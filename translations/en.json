@@ -579,7 +579,7 @@
     "未知": "Unknown",
     "被扑": "Pinned",
     "请等待复活": "Please wait for respawn",
-    "这个是gay": "Unknown",
+    "这个是gay": "Unknown class",
     "站在这自动攻击": "Auto attack here",
     "无相机锁定": "No Camera Lock",
     "销毁UI": "Destroy UI",
@@ -1086,5 +1086,13 @@
     "待加载": "waiting",
     "加载器已就绪，点击「加载脚本」": "Loader ready, click Load Script",
     " 已启动（": " started (",
-    "）": ")"
+    "）": ")",
+    "自瞄平滑度": "Aim Smoothness",
+    "显示FOV范围": "Show FOV Range",
+    "设备选择": "Device Selection",
+    "斧头": "Axe",
+    "碰撞箱部件": "Hitbox Part",
+    "扩展僵尸类型": "Extended Zombie Types",
+    "哑火概率": "Misfire Chance",
+    "允许同脚本用户显示你": "Allow Same-Script Users to See You"
 }
