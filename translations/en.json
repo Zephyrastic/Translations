@@ -1121,5 +1121,9 @@
     "铃": "Bell",
     "旗": "Flag",
     "火炮": "Cannon",
-    "宝箱": "Chest"
+    "宝箱": "Chest",
+    "智能切换": "Smart Switch",
+    "预判量微调": "Prediction Fine-Tune",
+    "启用预判": "Enable Prediction",
+    "保利炮免哑火": "Pauly Gun No Misfire"
 }
