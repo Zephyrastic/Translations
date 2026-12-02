@@ -671,7 +671,6 @@
     "脚本用户[": "Script User [",
     "透视同脚本用户": "ESP Script Users",
     "执行器: %s | 已自动适配": "Executor: %s | Auto-adapted",
-    "[SkinHub] 执行器: %s | 手机端: %s | Hook: %s | Drawing: %s | Connections: %s": "[SkinHub] Executor: %s | Mobile: %s | Hook: %s | Drawing: %s | Connections: %s",
     "启用光标": "Enable Cursor",
     "禁用僵尸动画": "Disable Zombie Animations",
     "紧凑侧边栏 / Compact Sidebar": "Compact Sidebar",
@@ -1301,5 +1300,6 @@
     "显示距离": "Show Distance",
     "启用快捷栏 / Keybind Bar": "Enable Quick Bar / Keybind Bar",
     "干扰效果": "Interference Effect",
-    "干扰方向": "Interference Direction"
+    "干扰方向": "Interference Direction",
+    "[SkinHub] 执行器: %s | 手机端: %s | Hook: %s | OTH: %s | Drawing: %s | Connections: %s": "[SkinHub] Executor: %s | Mobile: %s | Hook: %s | OTH: %s | Drawing: %s | Connections: %s"
 }
