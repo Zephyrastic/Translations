@@ -1299,5 +1299,7 @@
     "描边透明度": "Outline Transparency",
     "透视最远距离": "Max ESP Distance",
     "显示距离": "Show Distance",
-    "启用快捷栏 / Keybind Bar": "Enable Quick Bar / Keybind Bar"
+    "启用快捷栏 / Keybind Bar": "Enable Quick Bar / Keybind Bar",
+    "干扰效果": "Interference Effect",
+    "干扰方向": "Interference Direction"
 }
