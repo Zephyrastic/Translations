@@ -1325,5 +1325,7 @@
     " 启用失败": " Failed to enable",
     " 关闭失败": " Failed to disable",
     " 已启用": " Enabled",
-    " 已关闭": " Disabled"
+    " 已关闭": " Disabled",
+    "最近错误 / Recent Errors": "Recent Errors",
+    "无错误记录 / No errors recorded": "No errors recorded"
 }
