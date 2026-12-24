@@ -1327,5 +1327,18 @@
     " 已启用": " Enabled",
     " 已关闭": " Disabled",
     "最近错误 / Recent Errors": "Recent Errors",
-    "无错误记录 / No errors recorded": "No errors recorded"
+    "无错误记录 / No errors recorded": "No errors recorded",
+    "v棍母": "v棍母",
+    "异常运行环境": "Abnormal runtime environment",
+    "UI 库加载失败": "Failed to load UI library",
+    "透视老鼠士兵": "Mouse Soldier ESP",
+    "透视鼠王": "Rat King ESP",
+    "老鼠士兵": "Mouse Soldier",
+    "士兵": "Soldier",
+    "鼠王": "Rat King",
+    "攻击Bot": "Attack Bot",
+    "攻击鼠王": "Attack Rat King",
+    "枪械后坐力": "Gun Recoil",
+    "推动倍率": "Knockback Multiplier",
+    "智能": "Smart"
 }
